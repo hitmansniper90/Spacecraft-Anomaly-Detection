@@ -1,0 +1,14 @@
+{
+  "channels": 71,
+  "evaluations": 355,
+  "models": 5,
+  "evaluated_samples_per_model": 446212,
+  "anomalous_samples_per_model": 51525,
+  "annotated_events_per_model": 91,
+  "partially_evaluated_events_per_model": 8,
+  "channels_by_spacecraft": {
+    "SMAP": 48,
+    "MSL": 23
+  },
+  "audit": "PASSED"
+}

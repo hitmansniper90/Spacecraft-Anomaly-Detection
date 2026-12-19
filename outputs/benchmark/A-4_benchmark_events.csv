@@ -1,0 +1,6 @@
+model,event,start,end,event_length,evaluated_event_samples,detected,detected_samples,delay_samples,event_coverage,alarm_active_before_event
+LSTM V1,A1,4550,4660,111,111,True,11,9,0.0990990990990991,False
+LSTM V2,A1,4550,4660,111,111,True,100,11,0.9009009009009009,False
+Isolation Forest,A1,4550,4660,111,111,True,87,24,0.7837837837837838,False
+LSTM V3,A1,4550,4660,111,111,True,12,9,0.10810810810810811,False
+LSTM Autoencoder,A1,4550,4660,111,111,True,99,12,0.8918918918918919,False

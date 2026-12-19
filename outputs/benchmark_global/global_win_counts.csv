@@ -1,0 +1,16 @@
+metric,model,win_credit
+average_precision,Isolation Forest,11.0
+average_precision,LSTM Autoencoder,16.0
+average_precision,LSTM V1,6.0
+average_precision,LSTM V2,23.0
+average_precision,LSTM V3,15.0
+f1,Isolation Forest,13.4
+f1,LSTM Autoencoder,18.4
+f1,LSTM V1,12.4
+f1,LSTM V2,15.4
+f1,LSTM V3,11.4
+roc_auc,Isolation Forest,21.0
+roc_auc,LSTM Autoencoder,17.0
+roc_auc,LSTM V1,6.0
+roc_auc,LSTM V2,17.0
+roc_auc,LSTM V3,10.0
