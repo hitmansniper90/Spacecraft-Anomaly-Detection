@@ -1,0 +1,18 @@
+# Core data processing
+numpy==2.2.6
+pandas==3.1.1
+scipy==1.18.1
+
+# Machine learning
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# Deep learning (install the platform-appropriate PyTorch 2.7.1 build first)
+torch==2.7.1
+
+# Visualization
+matplotlib==3.11.2
+
+# Interactive dashboard
+streamlit==1.68.0
+plotly==7.2.0
