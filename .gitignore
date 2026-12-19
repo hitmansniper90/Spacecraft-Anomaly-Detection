@@ -1,0 +1,37 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local data and backups
+data/raw/
+data/processed/
+backups/
+
+# Generated artifacts
+outputs/models/
+outputs/metrics/
+outputs/figures/
+outputs/multichannel/
+
+# Model checkpoints
+*.pth
+*.pt
+*.joblib
+*.ckpt
+*.zip
+*.log
+
+# Local configuration and secrets
+.vscode/
+.idea/
+.env
+.streamlit/secrets.toml
+kaggle.json
+
+# Operating system
+.DS_Store
+Thumbs.db
